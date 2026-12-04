@@ -2,7 +2,7 @@
 
 Página de inscrição (landing page) para a **Jornada Python**, construída com HTML, **SASS** e JavaScript puro. O CSS segue a arquitetura **7-1** e a nomenclatura **BEM**, e passa por um pipeline de build com **PostCSS + Autoprefixer**.
 
-> Projeto de estudo, feito para praticar SASS e responsividade.
+> Projeto de estudo do curso **HTML & CSS Impressionador**: recriação de uma página de inscrição da Hashtag Treinamentos para praticar SASS e responsividade. Não é a página oficial; marca, textos e imagens pertencem à Hashtag.
 
 ![Topo da página no desktop](docs/screenshots/desktop-hero.png)
 
@@ -92,7 +92,7 @@ npm run watch:sass
 npm run build:css
 ```
 
-Depois é só abrir o `inscricao.html` no navegador.
+Depois é só abrir o `index.html` no navegador.
 
 ### Pipeline de build
 
