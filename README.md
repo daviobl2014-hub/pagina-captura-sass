@@ -2,6 +2,8 @@
 
 Página de inscrição (landing page) para a **Jornada Python**, construída com HTML, **SASS** e JavaScript puro. O CSS segue a arquitetura **7-1** e a nomenclatura **BEM**, e passa por um pipeline de build com **PostCSS + Autoprefixer**.
 
+🔗 **Ver online:** https://daviobl2014-hub.github.io/pagina-captura-sass/
+
 > Projeto de estudo do curso **HTML & CSS Impressionador**: recriação de uma página de inscrição da Hashtag Treinamentos para praticar SASS e responsividade. Não é a página oficial; marca, textos e imagens pertencem à Hashtag.
 
 ![Topo da página no desktop](docs/screenshots/desktop-hero.png)
@@ -14,7 +16,7 @@ Página de inscrição (landing page) para a **Jornada Python**, construída com
 
 ### Popup de inscrição
 
-Os botões "Quero participar" abrem um popup com o formulário de cadastro:
+Os botões "Quero participar" abrem um popup com o formulário de cadastro. É só demonstração: o envio está desativado e nenhum dado é coletado.
 
 ![Popup de inscrição](docs/screenshots/popup.png)
 
@@ -32,7 +34,7 @@ Os botões "Quero participar" abrem um popup com o formulário de cadastro:
 sass/
 ├── abstracts/   # variáveis, mixins e placeholders (%)
 ├── base/        # reset e tipografia
-├── components/  # botão, caixa, passo, rodapé, popup
+├── components/  # aviso, botão, caixa, passo, rodapé, popup
 ├── layout/      # seções e containers
 ├── pages/       # estilos específicos da página de inscrição
 └── main.scss    # importa tudo

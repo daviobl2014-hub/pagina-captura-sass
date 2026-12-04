@@ -1,0 +1,19 @@
+@use '../abstracts/helpers' as *;
+
+// -----------------------------------------------------------------------------
+// Faixa de aviso no topo: deixa claro que é um projeto de estudo
+// -----------------------------------------------------------------------------
+
+.aviso {
+  background-color: $cor-amarelo-claro;
+  color: $cor-preta;
+  border-bottom: 2px solid $cor-azul-escuro;
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  text-align: center;
+
+  @include respond(tiny) {
+    font-size: 1.4rem;
+  }
+}
