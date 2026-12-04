@@ -309,24 +309,24 @@ strong {
   background-color: rgba(255, 255, 255, 0.925);
   backdrop-filter: blur(2.5px);
 }
-.popup__imputs {
+.popup__inputs {
   display: flex;
   flex-flow: column nowrap;
   align-items: stretch;
   justify-content: start;
   gap: 1.02rem;
 }
-.popup__imput {
+.popup__input {
   border-radius: 5rem;
   border: solid 2px #000;
   padding: 1.28rem 1.82rem;
   font-size: inherit;
   color: inherit;
 }
-.popup__imput--amarelo {
+.popup__input--amarelo {
   border-color: #eebe2a;
 }
-.popup__imput:focus-visible {
+.popup__input:focus-visible {
   outline: none;
   box-shadow: 0 0 1rem 0 rgba(238, 190, 42, 0.8);
 }

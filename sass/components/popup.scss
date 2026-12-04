@@ -20,11 +20,11 @@
   background-color: rgba(255, 255, 255, 0.925);
   backdrop-filter: blur(2.5px);
 
-  &__imputs {
+  &__inputs {
     @include flex($direction: column, $gap: 1.02rem);
   }
 
-  &__imput {
+  &__input {
     border-radius: 5rem;
     border: solid 2px #000;
     padding: 1.28rem 1.82rem;
